@@ -212,7 +212,7 @@
       <div class="text-center max-w-3xl mx-auto mb-16">
         <span class="inline-block px-3 py-1 text-sm font-medium rounded-full bg-indigo-100 text-indigo-600 mb-4">Why Choose Us</span>
         <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">The Best Way to Shop Products</h2>
-        <p class="text-lg text-gray-600">We've simplified the process of importing premium products from China so you can shop with confidence.</p>
+        <p class="text-lg text-gray-600">We've simplified the process of buying the premium products with quality so you can shop with confidence with affordable price</p>
       </div>
       
       <div class="grid md:grid-cols-3 gap-6 md:gap-8 max-w-6xl mx-auto">
@@ -416,7 +416,7 @@
             <div class="relative z-10 flex flex-col items-center text-center p-6 bg-gray-50 rounded-xl border border-gray-100 hover:shadow-md transition">
               <div class="w-14 h-14 bg-indigo-600 rounded-full flex items-center justify-center text-white text-xl font-bold mb-4 shadow-md">1</div>
               <h3 class="text-xl font-bold text-gray-900 mb-3">Browse & Select</h3>
-              <p class="text-gray-600">Choose from our collection or send us links from AliExpress.</p>
+              <p class="text-gray-600">Choose from our collection</p>
             </div>
           </div>
           
@@ -444,10 +444,10 @@
             <h3 class="text-2xl font-bold text-gray-900 mb-4">Need Help Ordering?</h3>
             <p class="text-gray-600 mb-6">Our team is available on WhatsApp and Telegram to assist you with any questions or custom orders.</p>
             <div class="flex flex-col sm:flex-row justify-center gap-4">
-              <a href="#" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-green-500 hover:bg-green-600 transition shadow-md">
+              <a href="https://wa.me/251947346216" target="_blank" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-green-500 hover:bg-green-600 transition shadow-md">
                 <i class="fab fa-whatsapp mr-2 text-lg"></i> WhatsApp Us
               </a>
-              <a href="#" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700 transition shadow-md">
+              <a href="https://t.me/N1ceo" target="_blank" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700 transition shadow-md">
                 <i class="fab fa-telegram mr-2 text-lg"></i> Telegram
               </a>
             </div>
@@ -515,7 +515,7 @@
                 <div class="ml-4">
                   <h4 class="font-bold text-gray-900">Social Media</h4>
                   <div class="flex space-x-4 mt-2">
-                    <a href="#" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-700 hover:bg-indigo-600 hover:text-white transition">
+                    <a href="https://t.me/N1ceo" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-700 hover:bg-indigo-600 hover:text-white transition">
                       <i class="fab fa-telegram"></i>
                     </a>
                     <a href="#" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-700 hover:bg-pink-600 hover:text-white transition">
@@ -573,7 +573,7 @@
             </svg>
             ET commerce
           </a>
-          <p class="mb-4">Your trusted import service in Ethiopia bringing quality products from China.</p>
+          <p class="mb-4">Your trusted quality with affordable price in Ethiopia.</p>
           <div class="flex space-x-4">
             <a href="#" class="text-gray-400 hover:text-white transition">
               <i class="fab fa-facebook-f"></i>
@@ -581,7 +581,7 @@
             <a href="#" class="text-gray-400 hover:text-white transition">
               <i class="fab fa-instagram"></i>
             </a>
-            <a href="#" class="text-gray-400 hover:text-white transition">
+            <a href="https://t.me/N1ceo" class="text-gray-400 hover:text-white transition">
               <i class="fab fa-telegram"></i>
             </a>
             <a href="#" class="text-gray-400 hover:text-white transition">

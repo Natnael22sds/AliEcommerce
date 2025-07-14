@@ -136,9 +136,9 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     </div>
 
     <div class="mt-6 text-center">
-      <a href="view.php" class="inline-flex items-center text-sm font-medium text-gray-500 hover:text-gray-700">
+      <a href="index.php" class="inline-flex items-center text-sm font-medium text-gray-500 hover:text-gray-700">
         <i class="fas fa-chevron-left mr-1 text-xs"></i>
-        Back to store
+        Back to home
       </a>
     </div>
   </div>

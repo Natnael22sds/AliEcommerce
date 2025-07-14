@@ -75,7 +75,7 @@
     <!-- Payment Methods -->
     <div class="border-t border-gray-800 mt-12 pt-8">
       <div class="flex flex-col md:flex-row justify-between items-center">
-        <p class="text-gray-400 text-sm mb-4 md:mb-0">© 2025 Ethio Imports. All rights reserved.</p>
+        <p class="text-gray-400 text-sm mb-4 md:mb-0">© 2025 ET commerce. All rights reserved.</p>
         <div class="flex space-x-4">
             <img src="assets/images/telebirr.png" alt="Telebirr" class="h-8">
             <img src="assets/images/cbe_birr_light.png" alt="CBE Birr" class="h-8">
