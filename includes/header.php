@@ -4,6 +4,16 @@ if (!isset($_SESSION['customer_logged_in'])) {
   header("Location: login.php");
   exit;
 }
+
+require 'config.php';
+
+$cart_count = 0;
+if (isset($_SESSION['cart']) && is_array($_SESSION['cart'])) {
+  foreach ($_SESSION['cart'] as $item) {
+    $cart_count += $item['quantity'];
+  }
+}
+
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -96,8 +106,9 @@ if (!isset($_SESSION['customer_logged_in'])) {
         <a href="cart.php" class="relative text-gray-700 hover:text-indigo-600 transition ml-2">
           <i class="fas fa-shopping-cart text-xl"></i>
           <span class="cart-badge absolute inline-flex items-center justify-center w-5 h-5 text-xs font-bold leading-none text-white bg-red-500 rounded-full">
-            3
+            <?php echo $cart_count; ?>
           </span>
+
         </a>
       </nav>
 

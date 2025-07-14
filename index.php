@@ -120,56 +120,55 @@
   </nav>
 
   <!-- Hero Section -->
-  <section class="gradient-bg text-white">
-    <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28">
-      <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
-        <div class="order-2 md:order-1">
-          <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
-            Premium products with <span class="text-indigo-200">affordable prices</span>
-          </h1>
-          <p class="text-xl text-indigo-100 mb-8">Direct from China to your doorstep in Ethiopia with secure local payments</p>
-          
-          <div class="flex flex-col sm:flex-row gap-4">
-            <a href="view.php" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-indigo-600 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10 transition transform hover:-translate-y-1 shadow-lg">
-              Buy now <i class="fas fa-shopping-bag ml-2"></i>
-            </a>
-            <a href="#products" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-indigo-700 bg-opacity-80 hover:bg-opacity-90 md:py-4 md:text-lg md:px-10 transition transform hover:-translate-y-1 shadow-lg">
-              View Collection <i class="fas fa-chevron-down ml-2"></i>
-            </a>
-          </div>
-          
-          <div class="mt-8 flex flex-wrap items-center gap-4">
-            <div class="flex items-center">
-              <div class="flex -space-x-2">
-                <img class="h-8 w-8 rounded-full border-2 border-white" src="https://randomuser.me/api/portraits/women/44.jpg" alt="">
-                <img class="h-8 w-8 rounded-full border-2 border-white" src="https://randomuser.me/api/portraits/men/32.jpg" alt="">
-                <img class="h-8 w-8 rounded-full border-2 border-white" src="https://randomuser.me/api/portraits/women/68.jpg" alt="">
-              </div>
-              <span class="ml-3 text-sm text-indigo-100">Join 5,000+ happy customers</span>
+ <section class="gradient-bg text-white">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <div class="order-2 md:order-1">
+        <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-4">
+          Premium products with <span class="text-indigo-200">affordable prices</span>
+        </h1>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <a href="view.php" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-indigo-600 bg-white hover:bg-gray-50 transition transform hover:-translate-y-1 shadow">
+            Buy now <i class="fas fa-shopping-bag ml-2"></i>
+          </a>
+          <a href="#products" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-indigo-700 bg-opacity-80 hover:bg-opacity-90 transition transform hover:-translate-y-1 shadow">
+            View Collection <i class="fas fa-chevron-down ml-2"></i>
+          </a>
+        </div>
+
+        <div class="mt-6 flex flex-wrap items-center gap-3">
+          <div class="flex items-center">
+            <div class="flex -space-x-2">
+              <img class="h-7 w-7 rounded-full border-2 border-white" src="https://randomuser.me/api/portraits/women/44.jpg" alt="">
+              <img class="h-7 w-7 rounded-full border-2 border-white" src="https://randomuser.me/api/portraits/men/32.jpg" alt="">
+              <img class="h-7 w-7 rounded-full border-2 border-white" src="https://randomuser.me/api/portraits/women/68.jpg" alt="">
             </div>
+            <span class="ml-3 text-sm text-indigo-100">Join 5,000+ happy customers</span>
           </div>
         </div>
-        
-        <div class="relative order-1 md:order-2">
-          <div class="relative rounded-xl overflow-hidden shadow-2xl transform rotate-1 animate-float">
-            <img src="assets/images/frontPic.png" alt="Premium products collection" class="w-full h-auto object-cover">
-            <div class="absolute inset-0 bg-indigo-600 opacity-20"></div>
-          </div>
-          <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-lg shadow-lg hidden md:block">
-            <div class="flex items-center">
-              <div class="p-3 bg-indigo-100 rounded-full text-indigo-600">
-                <i class="fas fa-gem text-xl"></i>
-              </div>
-              <div class="ml-3">
-                <p class="font-bold text-gray-900">Premium Quality</p>
-                <p class="text-sm text-gray-500">Authentic Products</p>
-              </div>
+      </div>
+
+      <div class="relative order-1 md:order-2">
+        <div class="relative rounded-xl overflow-hidden shadow-2xl transform rotate-1 animate-float">
+          <img src="assets/images/frontPic.png" alt="Premium products collection" class="w-full h-auto object-cover">
+          <div class="absolute inset-0 bg-indigo-600 opacity-20"></div>
+        </div>
+        <div class="absolute -bottom-5 -left-5 bg-white p-3 rounded-lg shadow-lg hidden md:block">
+          <div class="flex items-center">
+            <div class="p-2 bg-indigo-100 rounded-full text-indigo-600">
+              <i class="fas fa-gem text-lg"></i>
+            </div>
+            <div class="ml-3">
+              <p class="font-bold text-gray-900 text-sm">Premium Quality</p>
+              <p class="text-xs text-gray-500">Authentic Products</p>
             </div>
           </div>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
+
 
   <!-- Trust Badges -->
   <div class="bg-white py-8 shadow-sm">
@@ -458,81 +457,7 @@
     </div>
   </section>
 
-  <!-- Testimonials -->
-  <section class="py-16 md:py-24 bg-gray-50">
-    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-16">
-        <span class="inline-block px-3 py-1 text-sm font-medium rounded-full bg-indigo-100 text-indigo-600 mb-4">Happy Customers</span>
-        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">What Our Customers Say</h2>
-        <p class="text-lg text-gray-600">Don't just take our word for it - hear from our satisfied customers</p>
-      </div>
-      
-      <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-        <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-          <div class="flex items-center mb-4">
-            <div class="flex text-yellow-400 text-sm mr-3">
-              <i class="fas fa-star"></i>
-              <i class="fas fa-star"></i>
-              <i class="fas fa-star"></i>
-              <i class="fas fa-star"></i>
-              <i class="fas fa-star"></i>
-            </div>
-            <span class="text-gray-500 text-sm">2 days ago</span>
-          </div>
-          <p class="text-gray-700 mb-4">"The magnetic eyelashes are amazing! Better quality than I expected and arrived so quickly. Will definitely order again!"</p>
-          <div class="flex items-center">
-            <img class="h-10 w-10 rounded-full mr-3" src="https://randomuser.me/api/portraits/women/32.jpg" alt="">
-            <div>
-              <h4 class="font-bold text-gray-900">Selam T.</h4>
-              <p class="text-gray-500 text-sm">Addis Ababa</p>
-            </div>
-          </div>
-        </div>
-        
-        <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-          <div class="flex items-center mb-4">
-            <div class="flex text-yellow-400 text-sm mr-3">
-              <i class="fas fa-star"></i>
-              <i class="fas fa-star"></i>
-              <i class="fas fa-star"></i>
-              <i class="fas fa-star"></i>
-              <i class="fas fa-star"></i>
-            </div>
-            <span class="text-gray-500 text-sm">1 week ago</span>
-          </div>
-          <p class="text-gray-700 mb-4">"I was skeptical about ordering jewelry online, but the golden bracelets are beautiful and exactly as pictured. The Telebirr payment was so convenient."</p>
-          <div class="flex items-center">
-            <img class="h-10 w-10 rounded-full mr-3" src="https://randomuser.me/api/portraits/women/44.jpg" alt="">
-            <div>
-              <h4 class="font-bold text-gray-900">Alem G.</h4>
-              <p class="text-gray-500 text-sm">Bahir Dar</p>
-            </div>
-          </div>
-        </div>
-        
-        <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-          <div class="flex items-center mb-4">
-            <div class="flex text-yellow-400 text-sm mr-3">
-              <i class="fas fa-star"></i>
-              <i class="fas fa-star"></i>
-              <i class="fas fa-star"></i>
-              <i class="fas fa-star"></i>
-              <i class="fas fa-star-half-alt"></i>
-            </div>
-            <span class="text-gray-500 text-sm">3 days ago</span>
-          </div>
-          <p class="text-gray-700 mb-4">"The humidifier works perfectly and makes my room smell amazing with the essential oils. Delivery was faster than I expected!"</p>
-          <div class="flex items-center">
-            <img class="h-10 w-10 rounded-full mr-3" src="https://randomuser.me/api/portraits/men/75.jpg" alt="">
-            <div>
-              <h4 class="font-bold text-gray-900">Michael K.</h4>
-              <p class="text-gray-500 text-sm">Hawassa</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+
 
   <!-- CTA -->
   <section class="py-16 md:py-24 bg-gray-900 text-white">
@@ -567,7 +492,7 @@
                 </div>
                 <div class="ml-4">
                   <h4 class="font-bold text-gray-900">Phone Support</h4>
-                  <p class="text-gray-600">+251 912 345 678</p>
+                  <p class="text-gray-600">+251 972735509</p>
                   <p class="text-sm text-gray-500">Mon-Sat, 8am-8pm</p>
                 </div>
               </div>
@@ -632,68 +557,6 @@
               </button>
             </form>
           </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="py-16 md:py-24 bg-gray-50">
-    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-4xl mx-auto">
-        <div class="text-center mb-16">
-          <span class="inline-block px-3 py-1 text-sm font-medium rounded-full bg-indigo-100 text-indigo-600 mb-4">Help Center</span>
-          <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Frequently Asked Questions</h2>
-          <p class="text-lg text-gray-600">Find answers to common questions about our products and services</p>
-        </div>
-        
-        <div id="faq" class="space-y-4">
-          <div class="bg-white p-5 rounded-xl shadow-sm border border-gray-200">
-            <button class="w-full flex justify-between items-center text-left">
-              <h3 class="font-bold text-gray-900">What payment methods do you accept?</h3>
-              <i class="fas fa-chevron-down text-indigo-600 ml-4"></i>
-            </button>
-            <div class="mt-3 text-gray-600 hidden">
-              <p>We accept Telebirr, CBE Birr, and cash on delivery. All payments are processed securely through local payment gateways.</p>
-            </div>
-          </div>
-          
-          <div class="bg-white p-5 rounded-xl shadow-sm border border-gray-200">
-            <button class="w-full flex justify-between items-center text-left">
-              <h3 class="font-bold text-gray-900">How long does delivery take?</h3>
-              <i class="fas fa-chevron-down text-indigo-600 ml-4"></i>
-            </button>
-            <div class="mt-3 text-gray-600 hidden">
-              <p>Delivery typically takes 1-2 business days in Addis Ababa and 3-5 business days to other major cities in Ethiopia.</p>
-            </div>
-          </div>
-          
-          <div class="bg-white p-5 rounded-xl shadow-sm border border-gray-200">
-            <button class="w-full flex justify-between items-center text-left">
-              <h3 class="font-bold text-gray-900">Can I return a product if I'm not satisfied?</h3>
-              <i class="fas fa-chevron-down text-indigo-600 ml-4"></i>
-            </button>
-            <div class="mt-3 text-gray-600 hidden">
-              <p>Yes, we offer a 14-day return policy for most products. The item must be unused and in its original packaging.</p>
-            </div>
-          </div>
-          
-          <div class="bg-white p-5 rounded-xl shadow-sm border border-gray-200">
-            <button class="w-full flex justify-between items-center text-left">
-              <h3 class="font-bold text-gray-900">Do you offer wholesale prices?</h3>
-              <i class="fas fa-chevron-down text-indigo-600 ml-4"></i>
-            </button>
-            <div class="mt-3 text-gray-600 hidden">
-              <p>Yes, we offer special wholesale pricing for bulk orders. Please contact our sales team via WhatsApp or Telegram for wholesale inquiries.</p>
-            </div>
-          </div>
-        </div>
-        
-        <div class="text-center mt-12">
-          <p class="text-gray-600 mb-4">Still have questions?</p>
-          <a href="#contact" class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-indigo-600 hover:bg-indigo-700 transition">
-            Contact Our Support Team <i class="fas fa-headset ml-2"></i>
-          </a>
         </div>
       </div>
     </div>

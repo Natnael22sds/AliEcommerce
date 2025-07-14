@@ -10,7 +10,7 @@
           </svg>
           <span class="ml-2 text-2xl font-bold text-white">ET commerce</span>
         </div>
-        <p class="text-sm">Your trusted source for quality imports from China to Ethiopia.</p>
+        <p class="text-sm">Your trusted source for quality work with us.</p>
         <div class="flex space-x-4 pt-2">
           <a href="#" class="text-gray-400 hover:text-white transition">
             <i class="fab fa-facebook-f"></i>
