@@ -149,19 +149,21 @@ if (!isset($_SESSION['customer_logged_in'])) {
   const mobileMenuButton = document.getElementById('mobile-menu-button');
   const mobileMenu = document.getElementById('mobile-menu');
 
-  mobileMenuButton.addEventListener('click', function() {
-    mobileMenu.classList.toggle('open');
+  mobileMenuButton.addEventListener('click', function(event) {
+  event.stopPropagation();  // <-- prevent it from bubbling up to the document
+  mobileMenu.classList.toggle('open');
 
-    // Toggle hamburger icon
-    const icon = mobileMenuButton.querySelector('i');
-    if (mobileMenu.classList.contains('open')) {
-      icon.classList.remove('fa-bars');
-      icon.classList.add('fa-times');
-    } else {
-      icon.classList.remove('fa-times');
-      icon.classList.add('fa-bars');
-    }
-  });
+  // Toggle hamburger icon
+  const icon = mobileMenuButton.querySelector('i');
+  if (mobileMenu.classList.contains('open')) {
+    icon.classList.remove('fa-bars');
+    icon.classList.add('fa-times');
+  } else {
+    icon.classList.remove('fa-times');
+    icon.classList.add('fa-bars');
+  }
+});
+
 
   // Close menu when clicking outside
   document.addEventListener('click', function(event) {

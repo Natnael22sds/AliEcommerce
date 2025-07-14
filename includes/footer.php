@@ -77,10 +77,9 @@
       <div class="flex flex-col md:flex-row justify-between items-center">
         <p class="text-gray-400 text-sm mb-4 md:mb-0">© 2025 Ethio Imports. All rights reserved.</p>
         <div class="flex space-x-4">
-          <img src="https://via.placeholder.com/40x25?text=Telebirr" alt="Telebirr" class="h-6">
-          <img src="https://via.placeholder.com/40x25?text=CBE" alt="CBE Birr" class="h-6">
-          <img src="https://via.placeholder.com/40x25?text=COD" alt="Cash on Delivery" class="h-6">
-          <img src="https://via.placeholder.com/40x25?text=Visa" alt="Visa" class="h-6">
+            <img src="assets/images/telebirr.png" alt="Telebirr" class="h-8">
+            <img src="assets/images/cbe_birr_light.png" alt="CBE Birr" class="h-8">
+            <img src="assets/images/cod.png" alt="Cash on Delivery" class="h-8">
         </div>
       </div>
     </div>
